@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="active">Weather</a>
+    <a href="ai.html">AI Generator</a>
+    <a href="history.html">History</a>
+  </nav>
+  <main>
+    <h1>Weather</h1>
+    <div class="card">
+      <form id="search-form" class="toolbar">
+        <input id="city" placeholder="Search a city, e.g. Riyadh" autocomplete="off">
+        <button id="search-btn" type="submit">Search</button>
+        <button type="button" id="unit-c" class="unit selected">°C</button>
+        <button type="button" id="unit-f" class="unit">°F</button>
+      </form>
+      <p id="weather-status">Loading weather…</p>
+      <div id="weather-result" hidden>
+        <h2 id="w-location"></h2>
+        <div class="w-row">
+          <img id="w-icon" alt="" width="100" height="100">
+          <div>
+            <div id="w-temp" class="w-temp"></div>
+            <div id="w-condition"></div>
+            <div id="w-desc" class="muted"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="muted">Click anywhere on the map to see the weather there.</p>
+      <div id="map"></div>
+    </div>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="weather.js"></script>
+</body>
+</html>

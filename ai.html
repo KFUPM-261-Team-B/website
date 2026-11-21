@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Weather</a>
+    <a href="ai.html" class="active">AI Generator</a>
+    <a href="history.html">History</a>
+  </nav>
+  <main>
+    <h1>AI Image Generator</h1>
+    <div class="card">
+      <form id="gen-form">
+        <label for="prompt">Describe the image you want:</label>
+        <textarea id="prompt" rows="3" placeholder="e.g. A camel walking in the desert at sunset"></textarea>
+        <button id="gen-btn" type="submit">Generate</button>
+      </form>
+      <p id="gen-status"></p>
+    </div>
+    <div class="card" id="result" hidden>
+      <img id="result-img" alt="Generated image">
+      <p id="result-text" class="muted"></p>
+      <div class="toolbar">
+        <input id="title" placeholder="Title (optional)">
+        <button id="save-btn" type="button">Save to History</button>
+      </div>
+      <p id="save-status"></p>
+    </div>
+  </main>
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="ai.js"></script>
+</body>
+</html>

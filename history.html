@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Weather</a>
+    <a href="ai.html">AI Generator</a>
+    <a href="history.html" class="active">History</a>
+  </nav>
+  <main>
+    <h1>Saved Results</h1>
+    <p id="hist-status">Loading…</p>
+    <div class="card" id="detail" hidden>
+      <div class="toolbar">
+        <h2 id="d-title"></h2>
+        <button type="button" id="d-close" class="unit">Close</button>
+      </div>
+      <img id="d-img" alt="Saved image">
+      <p><strong>Prompt:</strong> <span id="d-prompt"></span></p>
+      <p id="d-text" class="muted"></p>
+      <p id="d-date" class="muted"></p>
+    </div>
+    <div id="list"></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="history.js"></script>
+</body>
+</html>
